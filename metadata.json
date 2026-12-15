@@ -1,0 +1,6 @@
+{
+  "name": "Anzaar Restaurant",
+  "description": "Anzaar Restaurant — Fine dining and heritage culinary craft in Daska, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

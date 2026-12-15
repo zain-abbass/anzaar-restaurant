@@ -1,0 +1,3 @@
+# Direct-route SPA fallback for Cloudflare Pages & static hosts so direct visits
+# to /menu, /about, /gallery, /reservations, and /contact always resolve cleanly.
+/* /index.html 200

@@ -1,0 +1,149 @@
+/* ============================================================================
+ * Anzaar Restaurant — Design System Tokens
+ * Bold High-Contrast Dark Luxury Palette, Typography, Spacing, Elevation & Motion
+ * ============================================================================ */
+
+:root {
+  /* --------------------------------------------------------------------------
+   * 1. Brand Color Palette
+   * -------------------------------------------------------------------------- */
+  --anzaar-bg-main: #080808;
+  --anzaar-bg-secondary: #101010;
+  --anzaar-bg-card: #181818;
+  --anzaar-bg-elevated: #202020;
+
+  --anzaar-gold-primary: #d4af37;
+  --anzaar-gold-bright: #f1cc69;
+  --anzaar-gold-deep: #a77c28;
+
+  --anzaar-text-primary: #ffffff;
+  --anzaar-text-secondary: #d0ccc4;
+  --anzaar-text-muted: #a39d93;
+
+  --anzaar-border-subtle: #34312a;
+  --anzaar-border-gold: rgba(212, 175, 55, 0.42);
+
+  /* Semantic Surfaces & Foregrounds */
+  --color-bg-canvas: var(--anzaar-bg-main);
+  --color-bg-secondary: var(--anzaar-bg-secondary);
+  --color-bg-card: var(--anzaar-bg-card);
+  --color-bg-surface: var(--anzaar-bg-elevated);
+  --color-bg-accent: var(--anzaar-gold-primary);
+
+  --color-text-primary: var(--anzaar-text-primary);
+  --color-text-secondary: var(--anzaar-text-secondary);
+  --color-text-muted: var(--anzaar-text-muted);
+  --color-text-accent: var(--anzaar-gold-primary);
+  --color-text-on-accent: var(--anzaar-bg-main);
+
+  /* Semantic Status (paired with text/icons) */
+  --color-status-success: #7fb075;
+  --color-status-warning: var(--anzaar-gold-primary);
+  --color-status-error: #e07670;
+
+  /* Borders & Hairlines */
+  --color-border-subtle: var(--anzaar-border-subtle);
+  --color-border-default: #34312a;
+  --color-border-accent: var(--anzaar-border-gold);
+  --color-border-error: rgba(224, 118, 112, 0.7);
+
+  /* --------------------------------------------------------------------------
+   * 2. Typography Tokens
+   * -------------------------------------------------------------------------- */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Type Scale */
+  --text-display-xl: clamp(2.75rem, 5vw, 4.75rem);
+  --text-display-lg: clamp(2.15rem, 3.8vw, 3.5rem);
+  --text-heading-lg: clamp(1.75rem, 2.6vw, 2.375rem);
+  --text-heading-md: 1.5rem;
+  --text-heading-sm: 1.25rem;
+  --text-body-lg: 1.0625rem;
+  --text-body-md: 0.9375rem;
+  --text-body-sm: 0.8125rem;
+  --text-caption: 0.75rem;
+
+  /* Line Heights */
+  --leading-display: 1.06;
+  --leading-heading: 1.18;
+  --leading-body: 1.65;
+  --leading-tight: 1.35;
+
+  /* Tracking */
+  --tracking-display: -0.02em;
+  --tracking-heading: -0.01em;
+  --tracking-body: 0.01em;
+  --tracking-eyebrow: 0.16em;
+
+  /* --------------------------------------------------------------------------
+   * 3. Spacing & Layout Scale
+   * -------------------------------------------------------------------------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  --container-narrow: 960px;
+  --container-default: 1200px;
+  --container-wide: 1440px;
+
+  /* --------------------------------------------------------------------------
+   * 4. Borders & Radii
+   * -------------------------------------------------------------------------- */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --border-width-hairline: 1px;
+
+  /* --------------------------------------------------------------------------
+   * 5. Shadows & Focus Rings
+   * -------------------------------------------------------------------------- */
+  --shadow-surface: 0 18px 42px -16px rgba(0, 0, 0, 0.85), 0 1px 0 0 rgba(255, 255, 255, 0.03) inset;
+  --shadow-elevated: 0 24px 60px -18px rgba(0, 0, 0, 0.92), 0 1px 0 0 rgba(212, 175, 55, 0.1) inset;
+  --shadow-button-gold: 0 10px 28px -8px rgba(212, 175, 55, 0.45);
+  --shadow-focus-gold: 0 0 0 2px #080808, 0 0 0 4px rgba(212, 175, 55, 0.9);
+
+  /* --------------------------------------------------------------------------
+   * 6. Responsive Breakpoint References
+   * -------------------------------------------------------------------------- */
+  --bp-sm: 640px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1440px;
+
+  /* --------------------------------------------------------------------------
+   * 7. Motion & Interaction Timing
+   * -------------------------------------------------------------------------- */
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+  --duration-slow: 400ms;
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Z-Index Layers */
+  --z-base: 0;
+  --z-sticky: 20;
+  --z-header: 30;
+  --z-overlay: 40;
+  --z-modal: 50;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+    --duration-slow: 0ms;
+  }
+}
