@@ -120,7 +120,7 @@ export function BrandLogo({
                 : 'text-[9px] tracking-[0.22em]'
             )}
           >
-            ZELLBURY ROOFTOP · DASKA
+            RESTAURANT DASKA
           </span>
         </span>
       )}
